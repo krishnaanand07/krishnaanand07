@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Krishna Anand Chauhan
+ # Hi there 👋, I'm Krishna Anand Chauhan
 
 <h3 align="center">
 AI Engineer • Machine Learning Enthusiast • Data Science Student • Full Stack Developer
@@ -8,13 +8,13 @@ AI Engineer • Machine Learning Enthusiast • Data Science Student • Full St
   <a href="https://krishnaanandchauhan.online">
     <img src="https://img.shields.io/badge/🌐_Portfolio-krishnaanandchauhan.online-118AB2?style=for-the-badge" />
   </a>
-
+  
   <a href="https://www.linkedin.com/in/krishna-anand-chauhan/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
   <a href="mailto:krishnaanandchauhan9@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail" />
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
@@ -26,23 +26,21 @@ AI Engineer • Machine Learning Enthusiast • Data Science Student • Full St
 
 # 🚀 About Me
 
-🎓 Final Year B.Tech Student in **Computer Science & Engineering (Data Science)**
+🎓 **B.Tech in Computer Science & Engineering (Data Science)**
 
-💡 Passionate about Artificial Intelligence, Machine Learning, Deep Learning, Data Science, and building production-ready AI applications.
+💡 Passionate about **Artificial Intelligence, Machine Learning, Deep Learning, Data Science, and Full Stack Development**.
 
-🌐 Portfolio
-
-**https://krishnaanandchauhan.online**
+🚀 I enjoy building intelligent applications that solve real-world problems using AI and modern software engineering practices.
 
 ---
 
 ## 🔭 Currently Building
 
 - 🛡️ AI Healthcare Insurance Claim Fraud Detection Platform
-- 🤖 Intelligent AI Applications using LLMs & RAG
-- 🧠 Deep Learning Projects with TensorFlow & PyTorch
+- 🤖 AI Applications using LLMs & Retrieval-Augmented Generation (RAG)
+- 🧠 Deep Learning Projects using TensorFlow & PyTorch
 - ⚡ Production-ready AI + Full Stack Applications
-- 📚 Improving Problem Solving with Java DSA
+- 📚 Strengthening Java DSA & Problem Solving
 
 ---
 
@@ -54,19 +52,19 @@ AI Engineer • Machine Learning Enthusiast • Data Science Student • Full St
 - AI Agents
 - FastAPI
 - React
-- System Design
 - Docker
+- System Design
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 Career Goals
 
-- Secure an AI / ML Internship
-- Solve 300+ LeetCode Problems
-- Build Production-Level AI Projects
-- Contribute to Open Source
-- Publish Technical Blogs
-- Become an AI Engineer
+- 🚀 Secure an AI / Machine Learning Internship
+- 💯 Solve 300+ LeetCode Problems
+- 🤖 Build Production-Level AI Applications
+- 🌍 Contribute to Open Source
+- 📝 Publish Technical Blogs
+- 💼 Become an AI Engineer
 
 ---
 
@@ -94,22 +92,25 @@ AI Engineer • Machine Learning Enthusiast • Data Science Student • Full St
 
 ---
 
-## 🤖 Artificial Intelligence & Data Science
+## 🤖 AI • Machine Learning • Data Science
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
-![PowerBI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi)
 
 ---
 
-## 🌐 Web Development
+## 🌐 Full Stack Development
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
@@ -119,60 +120,90 @@ AI Engineer • Machine Learning Enthusiast • Data Science Student • Full St
 
 ## 🛠 Tools
 
-Git • GitHub • VS Code • Postman • Anaconda • Vercel
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
+![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
 
 ---
 
 # 🚀 Featured Projects
 
 ### 🛡️ AI Healthcare Insurance Claim Fraud Detection
-Machine Learning + FastAPI + React + RAG powered fraud detection platform.
+Machine Learning powered fraud detection platform built using **FastAPI, React, Python, MongoDB, and RAG**.
+
+---
 
 ### 🤖 Resume Analyzer using NLP
-AI-powered ATS resume analyzer with keyword extraction and skill matching.
+AI-powered ATS Resume Analyzer with keyword extraction, resume parsing, and intelligent skill matching.
+
+---
 
 ### 📈 Airline Passenger Forecasting
-Deep Learning time-series forecasting using LSTM.
+Deep Learning time-series forecasting using **LSTM**, TensorFlow, and Keras.
+
+---
 
 ### 🧠 Machine Learning Algorithms Collection
-Implementation of major ML algorithms from scratch and Scikit-learn.
+Implementation of major Machine Learning algorithms using **Scikit-learn**, NumPy, and Pandas.
 
-### 🌐 Personal Portfolio
-Modern responsive portfolio built using React, TypeScript, Tailwind CSS and deployed on Vercel.
+---
 
-➡️ **Live:** https://krishnaanandchauhan.online
+### 🌐 Personal Portfolio Website
+
+Modern AI-themed portfolio built using **React, TypeScript, Tailwind CSS, Framer Motion, and Vercel**.
+
+### 🔗 Live Website
+
+**🌐 https://krishnaanandchauhan.online**
 
 ---
 
 # 📈 GitHub Statistics
 
-![](https://github-readme-stats.vercel.app/api?username=krishnaanand07&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=krishnaanand07&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=krishnaanand07&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=krishnaanand07&theme=tokyonight&hide_border=true" height="170"/>
+</p>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=krishnaanand07&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnaanand07&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
 # 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=krishnaanand07&theme=algolia)
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=krishnaanand07&theme=algolia&margin-w=10&margin-h=10"/>
+</p>
 
 ---
 
-# 🌐 Connect With Me
+# 🤝 Let's Connect
 
-🌐 Portfolio  
-https://krishnaanandchauhan.online
+<p align="center">
 
-💼 LinkedIn  
-https://www.linkedin.com/in/krishna-anand-chauhan/
+<a href="https://krishnaanandchauhan.online">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-118AB2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
-📧 Email  
-krishnaanandchauhan9@gmail.com
+<a href="https://github.com/krishnaanand07">
+<img src="https://img.shields.io/badge/GitHub-krishnaanand07-181717?style=for-the-badge&logo=github"/>
+</a>
 
-🐙 GitHub  
-https://github.com/krishnaanand07
+<a href="https://www.linkedin.com/in/krishna-anand-chauhan/">
+<img src="https://img.shields.io/badge/LinkedIn-Krishna%20Anand%20Chauhan-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:krishnaanandchauhan9@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
 
 ---
 
@@ -182,4 +213,4 @@ https://github.com/krishnaanand07
 
 ---
 
-⭐ **If you like my work, consider starring my repositories!**
+⭐ **Thanks for visiting my profile! If you like my work, consider starring my repositories.**
