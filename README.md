@@ -90,7 +90,7 @@ Aspiring Data Scientist • Machine Learning & Deep Learning • Full Stack Deve
 ### 📊 GitHub Stats
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/krishnaanand07/krishnaanand07/main/generated/overview.svg" height="170"/>
+![Stats](https://raw.githubusercontent.com/krishnaanand07/github-stats/main/generated/overview.svg)
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishnaanand07&theme=tokyonight&hide_border=true" height="170"/>
 </p>
 
