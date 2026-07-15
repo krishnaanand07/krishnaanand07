@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Krishna Anand Chauhan 👋</h1>
+ <h1 align="center">Hi, I'm Krishna Anand Chauhan 👋</h1>
 
 <h3 align="center">
 Aspiring Data Scientist • Machine Learning & Deep Learning • Full Stack Developer
@@ -90,12 +90,12 @@ Aspiring Data Scientist • Machine Learning & Deep Learning • Full Stack Deve
 ### 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=krishnaanand07&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+<img src="https://raw.githubusercontent.com/krishnaanand07/krishnaanand07/main/generated/overview.svg" height="170"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishnaanand07&theme=tokyonight&hide_border=true" height="170"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=krishnaanand07&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://raw.githubusercontent.com/krishnaanand07/krishnaanand07/main/generated/languages.svg"/>
 </p>
 
 <p align="center">
